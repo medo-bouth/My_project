@@ -27,18 +27,18 @@ int main(){
             weaknote = note[i];
         }
     }
-    if(moyennote >= 90){
-        printf("Excellent ");
-    }else if(moyennote <90 && moyennote >= 80){
-        printf("Tres bien");
-    }else if(moyennote <80 && moyennote >= 70){
-        printf("Bien");
-    }else if(moyennote <70 && moyennote >= 60){
-        printf("Passable");
-    }else{
-        printf("Échec ");
-    }
     printf(" rapport final ....\n");
+    if(moyennote >= 90){
+        printf("Excellent note ");
+    }else if(moyennote <90 && moyennote >= 80){
+        printf("Tres bien note ");
+    }else if(moyennote <80 && moyennote >= 70){
+        printf("Bien note ");
+    }else if(moyennote <70 && moyennote >= 60){
+        printf("Passable note ");
+    }else{
+        printf("Échec note ");
+    }
     printf("total note est %.2f\n", totalnote);
     printf("moyen note est %.2f\n" , moyennote);
     printf("la note la plus haute est %.2f\n" , bignote);
