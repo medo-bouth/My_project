@@ -43,4 +43,5 @@ int main(){
     printf("moyen note est %.2f\n" , moyennote);
     printf("la note la plus haute est %.2f\n" , bignote);
     printf("la note la plus basse est %.2f" , weaknote);
+    return 0;
 }
