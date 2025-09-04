@@ -29,15 +29,15 @@ int main(){
     }
     printf(" rapport final ....\n");
     if(moyennote >= 90){
-        printf("Excellent note ");
+        printf("Excellent  \n");
     }else if(moyennote <90 && moyennote >= 80){
-        printf("Tres bien note ");
+        printf("Tres bien  \n");
     }else if(moyennote <80 && moyennote >= 70){
-        printf("Bien note ");
+        printf("Bien  \n");
     }else if(moyennote <70 && moyennote >= 60){
-        printf("Passable note ");
+        printf("Passable  \n");
     }else{
-        printf("Échec note ");
+        printf("Échec \n");
     }
     printf("total note est %.2f\n", totalnote);
     printf("moyen note est %.2f\n" , moyennote);
